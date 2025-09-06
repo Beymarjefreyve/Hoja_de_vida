@@ -1,26 +1,40 @@
 * {
-    background-color: #03071e;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex; /* Encierra el nav en un flexbox */
+    justify-content: space-between;  /* Centra en horizontal los elementos dentro del nav */
+    background-color: #000E0F;
+    padding: 15px;
+    font-family: 'Poppins', sans-serif;
+    
+}
+
+nav ul {
+    list-style: none; /* Elimina los puntos de la lista */
+    display: flex; /* Hace que los elementos de la lista estén en línea */
+    gap: 50px; /* Espacio entre los elementos de la lista */
+    font-weight: 600;
+}
+
+nav a {
     color: white;
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
 }
 
-.presentacion {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    gap: 20px;
-    padding: 20px;
+nav a:hover {
+    /*Cuando pase el mouse sobre el nav*/
+    color: #000E0F;
+    background-color: white;
+    padding: 10px;
+    transition: background-color 2s ease; /*Animacion bacana jaksajdk*/
 }
 
-.presentacion .texto h2{
-    font-size: 1.5cm;;
-}
-
-.presentacion .texto p{
-    font-size: 0.7cm;
-}
-
-.presentacion .imagen img{
-    border-radius: 50%;
-    width: 300px;
-    height: 300px;
+body {
+    background: #000E0F;
+    background: linear-gradient(180deg, rgba(0, 14, 15, 1) 16%, rgba(0, 6, 51, 1) 50%, rgba(0, 14, 15, 1) 91%);
+    color: white;
 }
