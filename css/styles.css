@@ -1,0 +1,26 @@
+* {
+    background-color: #03071e;
+    color: white;
+}
+
+.presentacion {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.presentacion .texto h2{
+    font-size: 1.5cm;;
+}
+
+.presentacion .texto p{
+    font-size: 0.7cm;
+}
+
+.presentacion .imagen img{
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+}
