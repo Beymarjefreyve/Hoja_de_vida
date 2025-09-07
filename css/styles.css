@@ -67,10 +67,11 @@ body {
 }
 
 .bienvenida:hover {
-    background-color: black;
+    background-color: black ;
 }
 
 /*------------------------------------------------------ PRESENTACION  --------------------------------------------------------------*/
+
 
 .presentacion {
     display: flex;
@@ -83,6 +84,32 @@ body {
     padding: 0 20px; /* Espacio a los lados para que no toque los bordes */
 }
 
+
+.presentacion .texto{
+    text-align: left;
+    padding: 50px; 
+}
+
+.presentacion .frase{
+    font-style: italic;
+    color: #4ede05; 
+}
+
+.presentacion .autor{
+    font-size: 80%;
+}
+
+.presentacion .imagen img{
+    width: 400px;
+    border-radius: 10%;
+    border: 1px solid black;
+    box-shadow: 5px 10px 6px black; /*Sombrita*/
+}
+
+.presentacion .imagen {
+    padding-right : 50px;
+}
+
 /*------------------------------------------------------ HABILIDADES  --------------------------------------------------------------*/
 
 .habilidades {
@@ -93,20 +120,26 @@ body {
     font-family: 'Poppins', sans-serif;
     font-size: 200%;
     text-align: center;
-    padding: 0 20px; /* Espacio a los lados para que no toque los bordes */
+    padding: 20px; /* Espacio a los lados para que no toque los bordes */
 }
 
-/*------------------------------------------------------ PROYECTOS  --------------------------------------------------------------*/
+.habilidades .texto{
+    text-align: left;
+    padding-left: 50px; 
+}
 
-.proyectos {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 100vh; /* Ocupa toda la altura de la ventana */
-    font-family: 'Poppins', sans-serif;
+.habilidades .texto h2{
     font-size: 200%;
-    text-align: center;
-    padding: 0 20px; /* Espacio a los lados para que no toque los bordes */
+    color: white;
+    text-shadow : 5px 10px 6px black; /* Sombra al texto derecha abajo y desvanecido */   
+}
+
+.habilidades .texto ul {
+    list-style-type: none; /* Quita los puntos */
+}
+
+.habilidades .imagenes{
+    padding: 50px;
 }
 
 /*------------------------------------------------------ EDUCACION  --------------------------------------------------------------*/
