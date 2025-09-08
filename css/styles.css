@@ -128,6 +128,11 @@ body {
     padding-left: 50px; 
 }
 
+.habilidades .texto-derecha{
+    text-align: left ;
+    padding-right: 50px; 
+}
+
 .habilidades .texto h2{
     font-size: 200%;
     color: white;
@@ -140,6 +145,10 @@ body {
 
 .habilidades .imagenes{
     padding: 50px;
+}
+
+.habilidades .tabla{
+    border-spacing: 50px; 
 }
 
 /*------------------------------------------------------ EDUCACION  --------------------------------------------------------------*/
@@ -155,6 +164,19 @@ body {
     padding: 0 20px; /* Espacio a los lados para que no toque los bordes */
 }
 
+.educacion .texto{
+    text-align: left; 
+    margin-left: 50px;
+    margin-right: 80px;
+}
+
+.educacion .imagen{
+    margin-right: 30px;
+    padding: 50px;
+    background-color: white;
+    border-radius: 10%;
+    box-shadow: 5px 10px 6px black; /*Sombrita*/
+}
 /*------------------------------------------------------ FOOTER CONTACTAME  --------------------------------------------------------------*/
 
 footer {
@@ -162,6 +184,32 @@ footer {
     padding: 20px;
     text-align: center;
     font-family: 'Poppins', sans-serif;
-    font-size: 150%;
+    font-size: 100%;
+    transition: background-color 2s ease; /*Animacion bacana jaksajdk*/
+}
+
+footer:hover {
+    background-color: black ;
+}
+
+footer .lista{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+footer .lista table{
+    border-spacing: 20px;
+}
+
+footer .lista a{
+    color: white;
+    text-decoration: none; 
+}
+
+footer .lista a:hover{
+    color: #000E0F;
+    background-color: white;
+    padding: 10px;
     transition: background-color 2s ease; /*Animacion bacana jaksajdk*/
 }
